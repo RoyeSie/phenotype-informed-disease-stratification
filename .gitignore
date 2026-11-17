@@ -1,0 +1,44 @@
+# Participant inputs and analysis outputs
+/input/*
+!/input/README.md
+/results/
+/process/
+*.RData
+*.rdata
+*.rds
+*.Rds
+*.log
+
+# Session state, local configuration, and credentials
+.Rhistory
+.Ruserdata
+.Renviron
+.Renviron.*
+.Rprofile
+.Rproj.user/
+.env
+.env.*
+.ssh/
+.aws/
+*.pem
+*.key
+credentials*
+secrets*
+
+# Genotypes and summary-statistic datasets
+*.bed
+*.bim
+*.fam
+*.bgen
+*.pgen
+*.pvar*
+*.psam
+*.vcf*
+*.sumstats*
+
+# Local build / editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.zip
