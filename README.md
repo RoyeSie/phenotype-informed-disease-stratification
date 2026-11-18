@@ -127,12 +127,6 @@ and the inherited failure-handling behavior described in the implementation note
 
 ## Documentation and checks
 
-This repository is currently private. Its URL alone does not grant access;
-GitHub access must be granted explicitly. For journal review without revealing
-reviewer account identities, provide a frozen code ZIP through the journal's
-submission system, subject to the editor's instructions. Keep participant data
-out of both the repository and the review archive.
-
 - [Detailed English guide](README_English.md)
 - [Chinese guide](README_zh-TW.md)
 - [Workflow, defaults, and implementation notes](docs/WORKFLOW.md)
